@@ -1,0 +1,16 @@
+[package]
+name = "vault-store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Encrypted store for non-seed vault state with transactional migrations"
+
+[dependencies]
+keystore-core = { path = "../keystore-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+
+[lints]
+workspace = true

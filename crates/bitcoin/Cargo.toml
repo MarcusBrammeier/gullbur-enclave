@@ -1,0 +1,17 @@
+[package]
+name = "gullbur-bitcoin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "In-house Bitcoin primitives — replaces the rust-bitcoin crate"
+
+[dependencies]
+k256 = { workspace = true }
+sha2 = { workspace = true }
+ripemd = { workspace = true }
+hex = { workspace = true }
+thiserror = { workspace = true }
+
+[lints]
+workspace = true

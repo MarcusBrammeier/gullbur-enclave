@@ -1,0 +1,92 @@
+[graph]
+all-features = false
+no-default-features = false
+exclude-dev = true
+
+[output]
+feature-depth = 1
+
+[advisories]
+# Only `informational = "unmaintained"` entries belong here — never a vulnerability with a fix.
+#
+# The ignore list is a liability: cargo-deny treats an ignore that matches no crate as an ERROR, so a
+# suppression outliving its crate turns the whole advisories check red and hides the real findings behind
+# plumbing noise. Every entry must therefore name a crate that is actually in the graph.
+#
+# Reviewed 2026-11-13. RUSTSEC-2024-0411..0419 (gtk-rs GTK3 bindings) were removed: those crates are no
+# longer in the graph under `exclude-dev = true`, so the entries only produced "advisory was not
+# encountered" errors.
+#
+#   - RUSTSEC-2024-0370: proc-macro-error, unmaintained; build-time only, handles no untrusted data.
+#   - RUSTSEC-2025-0075..0100: `unic-*` Unicode utilities, unmaintained; superseded by std.
+#   - RUSTSEC-2024-0449: unsafe-libyaml, unmaintained, no fixed upgrade; via serde_yaml in
+#     plugin-manifest (manifest parsing only, no untrusted input).
+#   - RUSTSEC-2026-0370..0372: zvariant / zvariant_derive / zbus_names, unmaintained; transitive
+#     via keyring's secret-service backend (OS keychain integration on Linux). No safe upgrade yet.
+#
+# Everything with a security severity is deliberately NOT ignored.
+ignore = [
+    "RUSTSEC-2024-0370",
+    "RUSTSEC-2024-0449",
+    "RUSTSEC-2025-0075",
+    "RUSTSEC-2025-0080",
+    "RUSTSEC-2025-0081",
+    "RUSTSEC-2025-0098",
+    "RUSTSEC-2025-0100",
+    "RUSTSEC-2026-0370",
+    "RUSTSEC-2026-0371",
+    "RUSTSEC-2026-0372",
+]
+
+[licenses]
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "MPL-2.0",
+    "Unlicense",
+    "CC0-1.0",
+    "0BSD",
+    "MIT-0",
+    "MITNFA",
+    "Zlib",
+    "Unicode-3.0",
+    "BSL-1.0",
+    "CDLA-Permissive-2.0",
+    "bzip2-1.0.6",
+    "NCSA",
+]
+confidence-threshold = 0.5
+
+[licenses.private]
+# Workspace crates are our own source (not third-party deps). Their license
+# (Apache-2.0 OR GPL-3.0-or-later) is intentional and not checked — deny only
+# gates third-party dependency licenses.
+ignore = true
+registries = []
+
+[bans]
+multiple-versions = "warn"
+wildcards = "allow"
+highlight = "all"
+workspace-default-features = "allow"
+external-default-features = "allow"
+allow-workspace = false
+allow = []
+deny = []
+skip = []
+skip-tree = []
+
+[sources]
+unknown-registry = "warn"
+unknown-git = "warn"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []
+
+[sources.allow-org]
+github = []
+gitlab = []
+bitbucket = []

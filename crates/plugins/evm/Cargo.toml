@@ -1,0 +1,21 @@
+[package]
+name = "plugin-evm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "EVM chain plugin — secp256k1 accounts, fee estimation and transaction signing (FPI)"
+
+[dependencies]
+wallet-plugin = { path = "../../wallet-plugin" }
+crypto-core = { path = "../../crypto-core" }
+
+# alloy — pending version compatibility with serde >=1.0.228.
+# EVM plugin currently uses k256 + sha3 directly for address/key derivation.
+k256 = { workspace = true }
+hex = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+async-trait = { workspace = true }
+reqwest = { workspace = true }
+
+[dev-dependencies]

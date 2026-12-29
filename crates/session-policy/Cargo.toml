@@ -1,0 +1,14 @@
+[package]
+name = "session-policy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "ERC-7715 session-key policy object — target/function/financial/temporal scopes (serde data types only)"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true
