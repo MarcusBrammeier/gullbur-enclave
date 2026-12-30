@@ -1,0 +1,20 @@
+[package]
+name = "xmr-host"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Monero binary downloader and monero-wallet-rpc process helper"
+
+[dependencies]
+bzip2 = ">=0.5,<1"
+hex = { workspace = true }
+reqwest = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+vault-trust = { version = "1.0.0-beta.5", path = "../vault-trust" }
+
+[lints]
+workspace = true
