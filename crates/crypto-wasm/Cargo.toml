@@ -1,0 +1,45 @@
+[package]
+name = "crypto-wasm"
+version = "1.0.0-beta.9"
+edition = "2024"
+license = "Apache-2.0 OR GPL-3.0-or-later"
+description = "WASM compilation target for Gullbúr Enclave AES-256-GCM isolation crypto"
+
+# Standalone build target: excluded from the root workspace so `wasm-pack build`
+# can resolve its wasm-specific dependency features (getrandom wasm_js) without
+# affecting the native workspace graph.
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+crypto-isolation = { version = "1.0.0-beta.9", path = "../crypto-isolation" }
+wasm-bindgen = ">=0.2,<1"
+serde_json = ">=1,<2"
+hex = ">=0.4,<1"
+getrandom = { version = "0.4", features = ["wasm_js"] }
+# rand_core 0.9 (dep of rand) pulls in getrandom 0.3.x which needs its own
+# wasm_js feature — Cargo can't unify features across semver-incompatible
+# versions from a single dep spec, so we add both explicitly.
+getrandom_03 = { package = "getrandom", version = "0.3", features = ["wasm_js"] }
+
+[profile.release]
+opt-level = "s"    # optimize for size (WASM)
+lto = true
+panic = "abort"
+strip = "symbols"
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = ["-O", "--enable-bulk-memory", "--enable-bulk-memory-opt"]
+
+[package.metadata.cargo-machete]
+ignored = ["getrandom", "getrandom_03"]
+
+[lints.rust]
+unsafe_code = "warn"
+unused_must_use = "deny"
+unused_unsafe = "deny"
+
+[lints.clippy]
+unwrap_used = "deny"

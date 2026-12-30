@@ -1,0 +1,17 @@
+[package]
+name = "vault-capability"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Per-call capability tokens — mint/verify/revoke 32-byte hex tokens bound to an auth level (constant-time compare, max 8 live)"
+
+[dependencies]
+auth-core = { version = "1.0.0-beta.9", path = "../auth-core" }
+hex = { workspace = true }
+rand = { workspace = true }
+subtle = "2"
+zeroize = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,286 @@
+{
+  "build_version": "1.0.0-beta.1",
+  "capabilities": [
+    "account_creation",
+    "address_validation",
+    "balance",
+    "broadcast",
+    "fee_estimation",
+    "signing"
+  ],
+  "cells": [
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "account_creation",
+      "chain": "btc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "btc_account_creation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "address_validation",
+      "chain": "btc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "btc_address_validation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "balance",
+      "chain": "btc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "btc_balance_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "broadcast",
+      "chain": "btc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "btc_broadcast_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "fee_estimation",
+      "chain": "btc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "btc_fee_estimation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "signing",
+      "chain": "btc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "btc_signing_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "account_creation",
+      "chain": "evm",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "evm_account_creation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "address_validation",
+      "chain": "evm",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "evm_address_validation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "balance",
+      "chain": "evm",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "evm_balance_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "broadcast",
+      "chain": "evm",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "evm_broadcast_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "fee_estimation",
+      "chain": "evm",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "evm_fee_estimation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "signing",
+      "chain": "evm",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "evm_signing_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "account_creation",
+      "chain": "ltc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "ltc_account_creation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "address_validation",
+      "chain": "ltc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "ltc_address_validation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "balance",
+      "chain": "ltc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "ltc_balance_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "broadcast",
+      "chain": "ltc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "ltc_broadcast_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "fee_estimation",
+      "chain": "ltc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "ltc_fee_estimation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "signing",
+      "chain": "ltc",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "ltc_signing_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "account_creation",
+      "chain": "xmr",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "xmr_account_creation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "address_validation",
+      "chain": "xmr",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "xmr_address_validation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "balance",
+      "chain": "xmr",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "xmr_balance_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "broadcast",
+      "chain": "xmr",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "xmr_broadcast_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "fee_estimation",
+      "chain": "xmr",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "xmr_fee_estimation_is_supported"
+      },
+      "state": "supported"
+    },
+    {
+      "build_version": "1.0.0-beta.1",
+      "capability": "signing",
+      "chain": "xmr",
+      "produced_at": "2026-12-28T10:08:11Z",
+      "source": {
+        "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+        "test": "xmr_signing_is_supported"
+      },
+      "state": "supported"
+    }
+  ],
+  "chains": [
+    "btc",
+    "evm",
+    "ltc",
+    "xmr"
+  ],
+  "commit": "3a5bd2b75b2c89e8e08d32a9972cb58376dbd495",
+  "produced_at": "2026-12-28T10:08:11Z",
+  "schema": 1
+}

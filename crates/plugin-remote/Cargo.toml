@@ -1,0 +1,32 @@
+[package]
+name = "plugin-remote"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Out-of-tree binary chain plugins over stdio JSON-RPC (fpi-jsonrpc-1)"
+
+[lib]
+name = "plugin_remote"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fpi-mock-plugin"
+path = "src/bin/fpi_mock_plugin.rs"
+
+[dependencies]
+async-trait = { workspace = true }
+crypto-core = { version = "1.0.0-beta.9", path = "../crypto-core" }
+ed25519-dalek = { workspace = true }
+hex = { workspace = true }
+plugin-manifest = { version = "1.0.0-beta.9", path = "../plugin-manifest" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+wallet-plugin = { version = "1.0.0-beta.9", path = "../wallet-plugin" }
+
+[lints]
+workspace = true
