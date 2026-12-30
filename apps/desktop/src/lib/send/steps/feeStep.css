@@ -1,0 +1,123 @@
+.fee-step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--g-space-16);
+}
+.fee-step .question {
+  margin: 0;
+  font-size: var(--g-type-title-size);
+  line-height: var(--g-type-title-line);
+  font-weight: var(--g-weight-medium);
+  color: var(--g-text-primary);
+}
+.fee-step .fee-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--g-space-8);
+}
+.fee-step .fee-option {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--g-space-12);
+  padding: var(--g-space-12);
+  background: var(--g-surface-1);
+  border: 1px solid var(--g-hairline);
+  border-radius: var(--g-radius-card);
+  color: var(--g-text-primary);
+  text-align: start;
+  font-family: var(--g-font-sans);
+  cursor: pointer;
+}
+.fee-step .skeleton-card {
+  cursor: default;
+}
+.fee-step .fee-option.selected {
+  border-color: var(--g-accent);
+  background: var(--g-surface-2);
+}
+.fee-step .fee-option:focus-visible {
+  outline: 2px solid var(--g-focus-ring);
+  outline-offset: 2px;
+}
+.fee-step .fee-option:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.fee-step .fee-name {
+  font-size: var(--g-type-body-size);
+  font-weight: var(--g-weight-medium);
+  inline-size: 72px;
+}
+.fee-step .fee-value {
+  font-size: var(--g-type-body-size);
+  font-variant-numeric: tabular-nums;
+}
+.fee-step .fee-time {
+  font-size: var(--g-type-small-size);
+  color: var(--g-text-secondary);
+}
+.fee-step .fee-total {
+  inline-size: 100%;
+  font-size: var(--g-type-small-size);
+  line-height: var(--g-type-small-line);
+  color: var(--g-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+.fee-step .inline-error {
+  margin: 0;
+  font-size: var(--g-type-small-size);
+  line-height: var(--g-type-small-line);
+  color: var(--g-critical);
+}
+.fee-step .retry-row {
+  display: flex;
+  justify-content: flex-start;
+}
+.fee-step .actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--g-space-8);
+  margin-block-start: var(--g-space-8);
+}
+.fee-step .btn {
+  block-size: var(--g-control-md);
+  padding-inline: var(--g-space-16);
+  border-radius: var(--g-radius-button);
+  border: 1px solid transparent;
+  font-family: var(--g-font-sans);
+  font-size: var(--g-type-small-size);
+  font-weight: var(--g-weight-medium);
+  cursor: pointer;
+}
+.fee-step .btn:focus-visible {
+  outline: 2px solid var(--g-focus-ring);
+  outline-offset: 2px;
+}
+.fee-step .btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.fee-step .btn.primary {
+  background: var(--g-accent);
+  color: var(--g-accent-text);
+  font-weight: var(--g-weight-semibold);
+}
+.fee-step .btn.secondary {
+  background: var(--g-surface-2);
+  color: var(--g-text-primary);
+  border-color: var(--g-hairline);
+}
+.fee-step .btn.ghost {
+  background: transparent;
+  color: var(--g-accent);
+  padding-inline: var(--g-space-8);
+}
+@media (max-width: 599px) {
+  .fee-step .actions {
+    flex-direction: column;
+  }
+  .fee-step .actions .btn {
+    inline-size: 100%;
+  }
+}

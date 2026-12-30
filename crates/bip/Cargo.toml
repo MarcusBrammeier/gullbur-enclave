@@ -1,0 +1,24 @@
+[package]
+name = "gullbur-bip"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "In-house BIP-39 mnemonics and BIP-32 hierarchical key derivation (secp256k1)"
+
+[lib]
+name = "bip"
+path = "src/lib.rs"
+
+[dependencies]
+hmac = { workspace = true }
+sha2 = { workspace = true }
+ripemd = { workspace = true }
+k256 = { workspace = true }
+hex = { workspace = true }
+rand = { workspace = true }
+zeroize = { workspace = true }
+thiserror = { workspace = true }
+
+[lints]
+workspace = true

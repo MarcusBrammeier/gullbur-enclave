@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Gullbúr Enclave architecture — v1.0.0-beta.7">
+<title>Gullbúr Enclave architecture — v1.0.0-beta.7</title>
+<defs><defs><radialGradient id="bgGlowA" cx="88%" cy="-6%" r="80%"><stop offset="0%" stop-color="#5C67DB" stop-opacity="0.22"/><stop offset="55%" stop-color="#5C67DB" stop-opacity="0.05"/><stop offset="100%" stop-color="#0B0C0E" stop-opacity="0"/></radialGradient><radialGradient id="bgGlowB" cx="6%" cy="108%" r="70%"><stop offset="0%" stop-color="#D98A1F" stop-opacity="0.15"/><stop offset="60%" stop-color="#D98A1F" stop-opacity="0.035"/><stop offset="100%" stop-color="#0B0C0E" stop-opacity="0"/></radialGradient><pattern id="bgGrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1D1E23" stroke-width="1" opacity="0.55"/></pattern></defs><linearGradient id="goldText" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0%" stop-color="#FCE3A1"/><stop offset="50%" stop-color="#F7C96B"/><stop offset="100%" stop-color="#D98A1F"/></linearGradient><linearGradient id="goldTextHi" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0%" stop-color="#FCE3A1"/><stop offset="60%" stop-color="#F7C96B"/><stop offset="100%" stop-color="#E7B55B"/></linearGradient><linearGradient id="indigoText" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A5AEFF"/><stop offset="100%" stop-color="#828FFF"/></linearGradient></defs>
+<rect x="0.00" y="0.00" width="1920.00" height="1080.00" rx="0" fill="#0B0C0E"/>
+<rect x="0.00" y="0.00" width="1920.00" height="1080.00" rx="0" fill="url(#bgGrid)" opacity="0.55"/>
+<rect x="0.00" y="0.00" width="1920.00" height="1080.00" rx="0" fill="url(#bgGlowA)"/>
+<rect x="0.00" y="0.00" width="1920.00" height="1080.00" rx="0" fill="url(#bgGlowB)"/>
+<rect x="20.00" y="20.00" width="1880.00" height="1040.00" rx="18" fill="none" stroke="#262832" stroke-width="1.2"/>
+<text x="40.00" y="68.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="38" font-weight="700" fill="url(#goldTextHi)">Gullbúr Enclave · Architecture</text>
+<text x="40.00" y="98.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#94A3B8">Trust boundaries, IPC authorisation, storage &amp; egress — v1.0.0-beta.7</text>
+<text x="1880.00" y="96.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="600" fill="#FBC25A" text-anchor="end">Unaudited beta — testnet/regtest only</text>
+<rect x="1749.60" y="32.00" width="130.40" height="34.00" rx="17.0" fill="#16181F" stroke="#D98A1F" stroke-width="1.2"/>
+<text x="1763.60" y="54.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="600" fill="#FCE3A1">v1.0.0-beta.7</text>
+<text x="44.00" y="130.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#64748B" letter-spacing="2.4">CLIENTS &amp; OPERATORS</text>
+<line x1="259.41" y1="126.00" x2="1880.00" y2="126.00" stroke="#262832" stroke-width="1.0" opacity="0.75"/>
+<rect x="40.00" y="144.00" width="445.00" height="124.00" rx="14" fill="#111216" stroke="#262832" stroke-width="1.2"/>
+<rect x="40.00" y="162.00" width="4.00" height="88.00" rx="2" fill="#22C55E"/>
+<text x="64.00" y="184.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EDEFF5">Desktop UI</text>
+<text x="64.00" y="212.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">Svelte 5 · Tauri v2</text>
+<rect x="394.73" y="226.00" width="66.27" height="24.00" rx="12.0" fill="#0F2417" stroke="#1E5233" stroke-width="1.2"/>
+<text x="404.73" y="242.03" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="600" fill="#4ADE80">shipped</text>
+<text x="64.00" y="240.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#64748B">Local signer host</text>
+<rect x="505.00" y="144.00" width="445.00" height="124.00" rx="14" fill="#111216" stroke="#262832" stroke-width="1.2"/>
+<rect x="505.00" y="162.00" width="4.00" height="88.00" rx="2" fill="#22C55E"/>
+<text x="529.00" y="184.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EDEFF5">Browser Extension</text>
+<text x="529.00" y="212.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">EIP-6963 provider · v0.2.0</text>
+<rect x="859.73" y="226.00" width="66.27" height="24.00" rx="12.0" fill="#0F2417" stroke="#1E5233" stroke-width="1.2"/>
+<text x="869.73" y="242.03" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="600" fill="#4ADE80">shipped</text>
+<text x="529.00" y="240.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#64748B">Approval bridge</text>
+<rect x="970.00" y="144.00" width="445.00" height="124.00" rx="14" fill="#111216" stroke="#262832" stroke-width="1.2"/>
+<rect x="970.00" y="162.00" width="4.00" height="88.00" rx="2" fill="#22C55E"/>
+<text x="994.00" y="184.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EDEFF5">MCP Server</text>
+<text x="994.00" y="212.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">stdio transport · scoped grants</text>
+<rect x="1324.73" y="226.00" width="66.27" height="24.00" rx="12.0" fill="#0F2417" stroke="#1E5233" stroke-width="1.2"/>
+<text x="1334.73" y="242.03" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="600" fill="#4ADE80">shipped</text>
+<text x="994.00" y="240.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#64748B">32 tools</text>
+<rect x="1435.00" y="144.00" width="445.00" height="124.00" rx="14" fill="#111216" stroke="#262832" stroke-width="1.2"/>
+<rect x="1435.00" y="162.00" width="4.00" height="88.00" rx="2" fill="#F5A524"/>
+<text x="1459.00" y="184.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EDEFF5">External stdio plugins</text>
+<text x="1459.00" y="212.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">re-hash every spawn · env_clear</text>
+<rect x="1774.35" y="226.00" width="81.65" height="24.00" rx="12.0" fill="#241B0B" stroke="#7A5316" stroke-width="1.2"/>
+<text x="1784.35" y="242.03" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="600" fill="#FBC25A">beta-gated</text>
+<text x="1459.00" y="240.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#64748B">beta gate enforced</text>
+<rect x="40.00" y="300.00" width="1840.00" height="148.00" rx="16" fill="#0E1017" stroke="#5C67DB" stroke-width="1.8"/>
+<rect x="41.00" y="301.00" width="1838.00" height="146.00" rx="15" fill="none" stroke="#828FFF" stroke-width="0.8" opacity="0.35"/>
+<text x="68.00" y="338.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#A5AEFF" letter-spacing="2.4">IPC BOUNDARY</text>
+<text x="1852.00" y="338.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#F7C96B" text-anchor="end">43-method AUTH_TABLE · 16 Open / 27 Protected</text>
+<rect x="68.00" y="362.00" width="154.42" height="46.00" rx="23.0" fill="#16181F" stroke="#343746" stroke-width="1.2"/>
+<text x="90.00" y="390.25" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">AES-256-GCM</text>
+<rect x="238.42" y="362.00" width="314.92" height="46.00" rx="23.0" fill="#16181F" stroke="#343746" stroke-width="1.2"/>
+<text x="260.42" y="390.25" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">Unix socket 0700 · SO_PEERCRED</text>
+<rect x="569.35" y="362.00" width="298.39" height="46.00" rx="23.0" fill="#16181F" stroke="#343746" stroke-width="1.2"/>
+<text x="591.35" y="390.25" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">method-scoped capability tokens</text>
+<rect x="883.74" y="362.00" width="321.83" height="46.00" rx="23.0" fill="#16181F" stroke="#343746" stroke-width="1.2"/>
+<text x="905.74" y="390.25" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">digest-bound approval queue · 120 s</text>
+<rect x="1221.57" y="362.00" width="251.06" height="46.00" rx="23.0" fill="#241B0B" stroke="#7A5316" stroke-width="1.2"/>
+<circle cx="1248.07" cy="385.00" r="4.05" fill="#F5A524"/>
+<text x="1254.82" y="390.25" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#FBC25A">mainnet beta gate -32001</text>
+<text x="44.00" y="488.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#64748B" letter-spacing="2.4">ENCLAVE ENGINE · CHAIN PLUGINS</text>
+<line x1="362.21" y1="484.00" x2="1880.00" y2="484.00" stroke="#262832" stroke-width="1.0" opacity="0.75"/>
+<rect x="40.00" y="500.00" width="800.00" height="168.00" rx="14" fill="#111216" stroke="#262832" stroke-width="1.2"/>
+<rect x="40.00" y="518.00" width="4.00" height="132.00" rx="2" fill="#828FFF"/>
+<text x="68.00" y="538.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EDEFF5">vault-core engine</text>
+<text x="816.00" y="538.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="end">in-process · Rust</text>
+<rect x="64.00" y="552.00" width="368.00" height="42.00" rx="8" fill="#16181F" stroke="#343746" stroke-width="1.1"/>
+<circle cx="84.00" cy="573.00" r="3.50" fill="#22C55E"/>
+<text x="98.00" y="577.73" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">SignerHandle — keys &amp; signing</text>
+<rect x="448.00" y="552.00" width="368.00" height="42.00" rx="8" fill="#16181F" stroke="#343746" stroke-width="1.1"/>
+<circle cx="468.00" cy="573.00" r="3.50" fill="#22C55E"/>
+<text x="482.00" y="577.73" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">Approval queue</text>
+<rect x="64.00" y="604.00" width="368.00" height="42.00" rx="8" fill="#16181F" stroke="#343746" stroke-width="1.1"/>
+<circle cx="84.00" cy="625.00" r="3.50" fill="#22C55E"/>
+<text x="98.00" y="629.73" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">Tor controller</text>
+<rect x="448.00" y="604.00" width="368.00" height="42.00" rx="8" fill="#16181F" stroke="#343746" stroke-width="1.1"/>
+<circle cx="468.00" cy="625.00" r="3.50" fill="#22C55E"/>
+<text x="482.00" y="629.73" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">Fiat rates</text>
+<rect x="864.00" y="500.00" width="1016.00" height="168.00" rx="14" fill="#111216" stroke="#262832" stroke-width="1.2"/>
+<rect x="864.00" y="518.00" width="4.00" height="132.00" rx="2" fill="#F7C96B"/>
+<text x="892.00" y="538.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EDEFF5">chain plugins</text>
+<text x="1852.00" y="538.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="end">pure Rust · 4 chains / 20 networks</text>
+<rect x="888.00" y="552.00" width="233.00" height="92.00" rx="10" fill="#16181F" stroke="#262832" stroke-width="1.1"/>
+<rect x="888.00" y="568.00" width="4.00" height="60.00" rx="2" fill="#F7931A"/>
+<text x="912.00" y="584.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#F7931A">BTC</text>
+<text x="912.00" y="606.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Bitcoin</text>
+<text x="912.00" y="627.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#64748B">PSBT · RBF</text>
+<circle cx="1107.00" cy="566.00" r="4.00" fill="#F5A524"/>
+<rect x="1133.00" y="552.00" width="233.00" height="92.00" rx="10" fill="#16181F" stroke="#262832" stroke-width="1.1"/>
+<rect x="1133.00" y="568.00" width="4.00" height="60.00" rx="2" fill="#60A5FA"/>
+<text x="1157.00" y="584.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#60A5FA">LTC</text>
+<text x="1157.00" y="606.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Litecoin</text>
+<text x="1157.00" y="627.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#64748B">PSBT · opt-in RBF</text>
+<circle cx="1352.00" cy="566.00" r="4.00" fill="#F5A524"/>
+<rect x="1378.00" y="552.00" width="233.00" height="92.00" rx="10" fill="#16181F" stroke="#262832" stroke-width="1.1"/>
+<rect x="1378.00" y="568.00" width="4.00" height="60.00" rx="2" fill="#818CF8"/>
+<text x="1402.00" y="584.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#818CF8">EVM</text>
+<text x="1402.00" y="606.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#94A3B8">EVM</text>
+<text x="1402.00" y="627.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#64748B">Type-2 · ERC-20</text>
+<circle cx="1597.00" cy="566.00" r="4.00" fill="#F5A524"/>
+<rect x="1623.00" y="552.00" width="233.00" height="92.00" rx="10" fill="#16181F" stroke="#262832" stroke-width="1.1"/>
+<rect x="1623.00" y="568.00" width="4.00" height="60.00" rx="2" fill="#FF6600"/>
+<text x="1647.00" y="584.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#FF6600">XMR</text>
+<text x="1647.00" y="606.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#94A3B8">Monero</text>
+<text x="1647.00" y="627.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#64748B">RingCT · CLSAG</text>
+<circle cx="1842.00" cy="566.00" r="4.00" fill="#F5A524"/>
+<text x="44.00" y="704.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#64748B" letter-spacing="2.4">STORAGE · EGRESS</text>
+<line x1="226.91" y1="700.00" x2="1880.00" y2="700.00" stroke="#262832" stroke-width="1.0" opacity="0.75"/>
+<rect x="40.00" y="716.00" width="800.00" height="144.00" rx="14" fill="#111216" stroke="#262832" stroke-width="1.2"/>
+<rect x="40.00" y="734.00" width="4.00" height="108.00" rx="2" fill="#D98A1F"/>
+<text x="68.00" y="750.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EDEFF5">Storage</text>
+<circle cx="74.00" cy="781.00" r="3.00" fill="#D98A1F"/>
+<text x="90.00" y="786.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">GBKF v3 keystore</text>
+<circle cx="74.00" cy="807.00" r="3.00" fill="#D98A1F"/>
+<text x="90.00" y="812.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">GBAF v2 store.enc · flock-guarded</text>
+<circle cx="74.00" cy="833.00" r="3.00" fill="#D98A1F"/>
+<text x="90.00" y="838.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">Encrypted XMR scan state</text>
+<rect x="864.00" y="716.00" width="1016.00" height="144.00" rx="14" fill="#111216" stroke="#262832" stroke-width="1.2"/>
+<rect x="864.00" y="734.00" width="4.00" height="108.00" rx="2" fill="#22C55E"/>
+<text x="892.00" y="750.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#EDEFF5">Egress &amp; network</text>
+<rect x="888.00" y="764.00" width="476.00" height="34.00" rx="8" fill="#16181F" stroke="#343746" stroke-width="1.1"/>
+<circle cx="908.00" cy="781.00" r="3.50" fill="#22C55E"/>
+<text x="922.00" y="785.73" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">socks5h Tor</text>
+<rect x="1380.00" y="764.00" width="476.00" height="34.00" rx="8" fill="#16181F" stroke="#343746" stroke-width="1.1"/>
+<circle cx="1400.00" cy="781.00" r="3.50" fill="#22C55E"/>
+<text x="1414.00" y="785.73" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">x402 DNS-pinned SSRF guard</text>
+<rect x="888.00" y="806.00" width="476.00" height="34.00" rx="8" fill="#16181F" stroke="#343746" stroke-width="1.1"/>
+<circle cx="908.00" cy="823.00" r="3.50" fill="#22C55E"/>
+<text x="922.00" y="827.73" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">update-checker · Ed25519</text>
+<rect x="1380.00" y="806.00" width="476.00" height="34.00" rx="8" fill="#16181F" stroke="#343746" stroke-width="1.1"/>
+<circle cx="1400.00" cy="823.00" r="3.50" fill="#22C55E"/>
+<text x="1414.00" y="827.73" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#94A3B8">LWS</text>
+<line x1="262.50" y1="268.00" x2="262.50" y2="298.00" stroke="#5C67DB" stroke-width="1.6" opacity="0.75"/>
+<path d="M 258.0 294.0 L 262.5 300.0 L 267.0 294.0" fill="none" stroke="#5C67DB" stroke-width="1.6" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="727.50" y1="268.00" x2="727.50" y2="298.00" stroke="#5C67DB" stroke-width="1.6" opacity="0.75"/>
+<path d="M 723.0 294.0 L 727.5 300.0 L 732.0 294.0" fill="none" stroke="#5C67DB" stroke-width="1.6" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1192.50" y1="268.00" x2="1192.50" y2="298.00" stroke="#5C67DB" stroke-width="1.6" opacity="0.75"/>
+<path d="M 1188.0 294.0 L 1192.5 300.0 L 1197.0 294.0" fill="none" stroke="#5C67DB" stroke-width="1.6" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1657.50" y1="268.00" x2="1657.50" y2="298.00" stroke="#5C67DB" stroke-width="1.6" opacity="0.75"/>
+<path d="M 1653.0 294.0 L 1657.5 300.0 L 1662.0 294.0" fill="none" stroke="#5C67DB" stroke-width="1.6" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="440.00" y1="448.00" x2="440.00" y2="498.00" stroke="#5C67DB" stroke-width="1.6" opacity="0.75"/>
+<path d="M 435.5 494.0 L 440.0 500.0 L 444.5 494.0" fill="none" stroke="#5C67DB" stroke-width="1.6" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1372.00" y1="448.00" x2="1372.00" y2="498.00" stroke="#5C67DB" stroke-width="1.6" opacity="0.75"/>
+<path d="M 1367.5 494.0 L 1372.0 500.0 L 1376.5 494.0" fill="none" stroke="#5C67DB" stroke-width="1.6" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="842.00" y1="584.00" x2="860.00" y2="584.00" stroke="#5C67DB" stroke-width="1.6" opacity="0.75"/>
+<path d="M 856.0 579.5 L 862.0 584.0 L 856.0 588.5" fill="none" stroke="#5C67DB" stroke-width="1.6" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="440.00" y1="668.00" x2="440.00" y2="714.00" stroke="#5C67DB" stroke-width="1.6" opacity="0.75"/>
+<path d="M 435.5 710.0 L 440.0 716.0 L 444.5 710.0" fill="none" stroke="#5C67DB" stroke-width="1.6" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1372.00" y1="668.00" x2="1372.00" y2="714.00" stroke="#5C67DB" stroke-width="1.6" opacity="0.75"/>
+<path d="M 1367.5 710.0 L 1372.0 716.0 L 1376.5 710.0" fill="none" stroke="#5C67DB" stroke-width="1.6" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="842.00" y1="788.00" x2="860.00" y2="788.00" stroke="#5C67DB" stroke-width="1.6" opacity="0.75"/>
+<path d="M 856.0 783.5 L 862.0 788.0 L 856.0 792.5" fill="none" stroke="#5C67DB" stroke-width="1.6" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="40.00" y1="886.00" x2="1880.00" y2="886.00" stroke="#343746" stroke-width="1.0"/>
+<circle cx="49.00" cy="911.00" r="5.00" fill="#22C55E"/>
+<text x="62.00" y="916.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">shipped / fixed</text>
+<circle cx="200.26" cy="911.00" r="5.00" fill="#F5A524"/>
+<text x="213.26" y="916.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">beta-gated</text>
+<circle cx="322.40" cy="911.00" r="5.00" fill="#E5484D"/>
+<text x="335.40" y="916.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">warning</text>
+<circle cx="428.44" cy="911.00" r="5.00" fill="#828FFF"/>
+<text x="441.44" y="916.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">trust boundary</text>
+<text x="44.00" y="954.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="600" fill="#FBC25A">Unaudited beta — testnet/regtest only · mainnet locked behind beta gate</text>
+<text x="44.00" y="1004.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">github.com/MarcusBrammeier/gullbur-enclave</text>
+<text x="1880.00" y="1004.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="end">Apache-2.0 OR GPL-3.0-or-later</text>
+<text x="960.00" y="1004.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="middle">v1.0.0-beta.7 · 33 Rust crates · 2,840 tests · 5 fuzz targets</text>
+</svg>

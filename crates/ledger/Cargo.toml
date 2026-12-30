@@ -1,0 +1,22 @@
+[package]
+name = "gullbur-ledger"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Ledger hardware-wallet foundation: Linux hidraw transport, HID/APDU framing, BTC and Ethereum app commands"
+rust-version = "1.85"
+
+[lib]
+name = "gullbur_ledger"
+path = "src/lib.rs"
+
+[dependencies]
+hex = { workspace = true }
+sha3 = { workspace = true }
+
+[dev-dependencies]
+hex = { workspace = true }
+
+[lints]
+workspace = true
