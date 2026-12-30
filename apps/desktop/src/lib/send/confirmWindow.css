@@ -1,0 +1,157 @@
+.confirm-window {
+  display: flex;
+  flex-direction: column;
+  gap: var(--g-space-16);
+}
+.confirm-window .chain-line {
+  display: flex;
+  align-items: center;
+  gap: var(--g-space-8);
+}
+.confirm-window .chain-label {
+  font-size: var(--g-type-small-size);
+  line-height: var(--g-type-small-line);
+  font-weight: var(--g-weight-medium);
+  color: var(--g-text-secondary);
+  letter-spacing: 0.04em;
+}
+.confirm-window .amount-row {
+  display: flex;
+  align-items: baseline;
+  gap: var(--g-space-8);
+}
+.confirm-window .amount-value {
+  font-size: var(--g-type-heading-size);
+  line-height: var(--g-type-heading-line);
+  font-weight: var(--g-weight-semibold);
+  font-variant-numeric: tabular-nums;
+  color: var(--g-text-primary);
+}
+.confirm-window .amount-symbol {
+  font-size: var(--g-type-small-size);
+  line-height: var(--g-type-small-line);
+  font-weight: var(--g-weight-normal);
+  color: var(--g-text-secondary);
+}
+.confirm-window .recipient-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--g-space-4);
+}
+.confirm-window .field-label {
+  font-size: var(--g-type-caption-size);
+  line-height: var(--g-type-caption-line);
+  font-weight: var(--g-weight-medium);
+  color: var(--g-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.confirm-window .recipient-address {
+  padding: var(--g-space-12);
+  background: var(--g-surface-2);
+  border: 1px solid var(--g-hairline);
+  border-radius: var(--g-radius-card);
+}
+.confirm-window .recipient-address .address {
+  align-items: flex-start;
+}
+.confirm-window .recipient-address .address code {
+  flex-wrap: wrap;
+  row-gap: var(--g-space-4);
+  min-inline-size: 0;
+}
+.confirm-window .detail-rows {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--g-space-4);
+}
+.confirm-window .detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--g-space-16);
+  font-size: var(--g-type-body-size);
+  line-height: var(--g-type-body-line);
+}
+.confirm-window dt {
+  color: var(--g-text-secondary);
+}
+.confirm-window dd {
+  margin: 0;
+  color: var(--g-text-primary);
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+  overflow-wrap: anywhere;
+}
+.confirm-window .mono {
+  font-family: var(--g-font-mono, monospace);
+  font-size: var(--g-type-small-size);
+  line-height: var(--g-type-small-line);
+}
+.confirm-window .countdown {
+  margin: 0;
+  font-size: var(--g-type-small-size);
+  line-height: var(--g-type-small-line);
+  color: var(--g-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+.confirm-window .expired,
+.confirm-window .mismatch {
+  margin: 0;
+  font-size: var(--g-type-small-size);
+  line-height: var(--g-type-small-line);
+  color: var(--g-critical);
+}
+.confirm-window .actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--g-space-8);
+  margin-block-start: var(--g-space-8);
+}
+.confirm-window .btn {
+  block-size: var(--g-control-md);
+  padding-inline: var(--g-space-16);
+  border-radius: var(--g-radius-button);
+  border: 1px solid transparent;
+  font-family: var(--g-font-sans);
+  font-size: var(--g-type-small-size);
+  font-weight: var(--g-weight-medium);
+  cursor: pointer;
+}
+.confirm-window .btn:focus-visible {
+  outline: 2px solid var(--g-focus-ring);
+  outline-offset: 2px;
+}
+.confirm-window .btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.confirm-window .demo-sign-note {
+  margin: 0;
+  align-self: center;
+  font-size: var(--g-type-small-size);
+  line-height: var(--g-type-small-line);
+  color: var(--g-text-secondary);
+  text-align: end;
+}
+.confirm-window .reject {
+  background: var(--g-surface-2);
+  color: var(--g-text-primary);
+  border-color: var(--g-hairline);
+}
+@media (max-width: 599px) {
+  .confirm-window .actions {
+    flex-direction: column;
+  }
+  .confirm-window .actions .btn {
+    inline-size: 100%;
+  }
+}
+/* Zero motion while the signing digest is on screen: cancel the Dialog
+   primitive's enter animation for this dialog only. */
+.dialog-layer:has([data-testid='confirm-window']) .scrim,
+.dialog-layer:has([data-testid='confirm-window']) .dialog {
+  animation-name: none;
+  transition-property: none;
+}

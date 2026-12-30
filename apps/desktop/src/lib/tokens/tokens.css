@@ -1,0 +1,324 @@
+/*
+ * Gullbúr Enclave — ratified design tokens.
+ * Source of truth. Anti-invention lint: apps/desktop/scripts/lint-tokens.mjs
+ * Do not add values here without ratification; nothing outside this
+ * directory may hard-code a colour, duration, easing, spacing or radius.
+ *
+ * Theme model (lib/theme.svelte.ts drives these attributes on <html>):
+ *   data-theme  dark (default) | light
+ *   data-accent indigo (default) | emerald | amber | cyan | rose
+ *   data-motion normal (default) | reduced | expressive
+ * Palette blocks below are the only place raw colour values may live.
+ */
+
+/* Bundled variable fonts — Latin subsets, SIL OFL 1.1 (see static/fonts/README.md). */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/Inter-latin-var.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("/fonts/JetBrainsMono-latin-var.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+
+:root,
+:host {
+  /* Typography — families */
+  --g-font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --g-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Colour — canvas and surfaces (dark default) */
+  --g-canvas: #0B0C0E;
+  --g-surface-1: #131417;
+  --g-surface-2: #191A1E;
+  --g-surface-3: #232429;
+  --g-surface-hover: #1F2025;
+  --g-overlay: #1D1E23;
+  --g-scrim: rgba(7, 8, 10, 0.72);
+
+  /* Colour — text */
+  --g-text-primary: #F4F5F6;
+  --g-text-secondary: #9DA1A8;
+  --g-text-tertiary: #6E7278;
+
+  /* Colour — accent */
+  --g-accent: #6E79F0;
+  --g-accent-hover: #828FFF;
+  --g-accent-pressed: #5C67DB;
+  --g-accent-subtle: rgba(110, 121, 240, 0.10);
+  --g-accent-text: #0B0C0E;
+
+  /* Colour — status */
+  /* Capability dot active state — alias keeps the trust token name out of shell markup. */
+  --g-cap-dot-on: var(--g-trust-verified);
+  --g-critical: #E5484D;
+  --g-critical-hover: #F55A5E;
+  --g-critical-subtle: rgba(229, 72, 77, 0.12);
+  --g-trust-verified: #27A64A;
+  --g-trust-unverified: #8A8F98;
+  --g-trust-failed: #F0474B;
+  --g-verified-subtle: rgba(39, 166, 74, 0.14);
+  --g-warn: #F5A524;
+  --g-warn-subtle: rgba(245, 165, 36, 0.12);
+
+  /* Colour — read-only fields */
+  --g-read-only-text: #9DA1A8;
+  --g-read-only-border: #4A4D55;
+
+  /* Colour — lines and focus */
+  --g-hairline: #232429;
+  --g-focus-ring: #828FFF;
+
+  /* Elevation (subtle; light palette overrides) */
+  --g-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --g-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --g-shadow-ring: 0 0 0 1px var(--g-hairline);
+
+  /* Controls — heights */
+  --g-control-sm: 28px;
+  --g-control-md: 36px;
+  --g-control-lg: 44px;
+
+  /* Type scale — size / line-height */
+  --g-type-caption-size: 12px;
+  --g-type-caption-line: 16px;
+  --g-type-small-size: 13px;
+  --g-type-small-line: 18px;
+  --g-type-body-size: 15px;
+  --g-type-body-line: 22px;
+  --g-type-title-size: 20px;
+  --g-type-title-line: 28px;
+  --g-type-heading-size: 28px;
+  --g-type-heading-line: 34px;
+  --g-type-display-size: 40px;
+  --g-type-display-line: 44px;
+
+  /* Weights — the only three allowed */
+  --g-weight-normal: 400;
+  --g-weight-medium: 510;
+  --g-weight-semibold: 590;
+
+  /* Spacing scale */
+  --g-space-4: 4px;
+  --g-space-8: 8px;
+  --g-space-12: 12px;
+  --g-space-16: 16px;
+  --g-space-24: 24px;
+  --g-space-32: 32px;
+  --g-space-48: 48px;
+
+  /* Radii — scale */
+  --g-radius-sm: 4px;  /* chips */
+  --g-radius-md: 6px;  /* inputs, buttons */
+  --g-radius-lg: 8px;  /* cards */
+  --g-radius-xl: 12px; /* sheets, dialogs */
+
+  /* Radii — semantic aliases */
+  --g-radius-chip: var(--g-radius-sm);
+  --g-radius-input: var(--g-radius-md);
+  --g-radius-button: var(--g-radius-md);
+  --g-radius-card: var(--g-radius-lg);
+  --g-radius-sheet: var(--g-radius-xl);
+  --g-radius-dialog: var(--g-radius-xl);
+
+  /* Layering — single z-index scale (approval badge sits below the active dialog) */
+  --g-z-base: 0;
+  --g-z-sticky: 10;
+  --g-z-drawer: 20;
+  --g-z-sheet: 30;
+  --g-z-palette: 80;
+  --g-z-dialog: 100;
+  --g-z-approval-badge: 155;
+  --g-z-approval: 160;
+  --g-z-toast: 180;
+  --g-z-demo-banner: 200;
+
+  /* Motion — durations */
+  --g-dur-instant: 60ms;
+  --g-dur-fast: 100ms;
+  --g-dur-base: 160ms;
+  --g-dur-slow: 280ms;
+  --g-dur-celebrate: 420ms;
+  --g-dur-tween: 260ms;
+  --g-dur-pulse: 1200ms;
+  --g-dur-spin: 900ms;
+
+  /* Motion — easing */
+  --g-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --g-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --g-ease-std: cubic-bezier(0.2, 0, 0, 1);
+  --g-ease-standard: var(--g-ease-std);
+  --g-ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --g-ease-enter: cubic-bezier(0.2, 0, 0, 1);
+  --g-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+}
+
+/* ── Light palette (opt-in via Settings; Decision #1) ─────────────────────── */
+[data-theme="light"] {
+  --g-canvas: #F6F7F9;
+  --g-surface-1: #FFFFFF;
+  --g-surface-2: #EEF0F4;
+  --g-surface-3: #E2E5EC;
+  --g-surface-hover: #E8EBF0;
+  --g-overlay: #FFFFFF;
+  --g-scrim: rgba(11, 12, 14, 0.42);
+
+  --g-text-primary: #111318;
+  --g-text-secondary: #4B505B;
+  --g-text-tertiary: #717682;
+
+  --g-accent: #4F5BD5;
+  --g-accent-hover: #4650C4;
+  --g-accent-pressed: #3A44B0;
+  --g-accent-subtle: rgba(79, 91, 213, 0.10);
+  --g-accent-text: #FFFFFF;
+
+  --g-cap-dot-on: var(--g-trust-verified);
+  --g-critical: #C22C31;
+  --g-critical-hover: #A82328;
+  --g-critical-subtle: rgba(194, 44, 49, 0.09);
+  --g-trust-verified: #157F3B;
+  --g-trust-unverified: #5C6370;
+  --g-trust-failed: #C22C31;
+  --g-verified-subtle: rgba(21, 127, 59, 0.10);
+  --g-warn: #B45309;
+  --g-warn-subtle: rgba(180, 83, 9, 0.10);
+
+  --g-read-only-text: #5C6370;
+  --g-read-only-border: #B8BEC9;
+
+  --g-hairline: #D8DCE3;
+  --g-focus-ring: #4F5BD5;
+
+  --g-shadow-sm: 0 1px 2px rgba(17, 19, 24, 0.08);
+  --g-shadow-md: 0 8px 24px rgba(17, 19, 24, 0.14);
+  --g-shadow-ring: 0 0 0 1px var(--g-hairline);
+}
+
+/* ── Accent presets — dark (default data-accent values) ───────────────────── */
+[data-accent="indigo"] {
+  --g-accent: #6E79F0;
+  --g-accent-hover: #828FFF;
+  --g-accent-pressed: #5C67DB;
+  --g-accent-subtle: rgba(110, 121, 240, 0.10);
+  --g-focus-ring: #828FFF;
+  --g-accent-text: #0B0C0E;
+}
+[data-accent="emerald"] {
+  --g-accent: #2FBF71;
+  --g-accent-hover: #47D688;
+  --g-accent-pressed: #23A15D;
+  --g-accent-subtle: rgba(47, 191, 113, 0.12);
+  --g-focus-ring: #47D688;
+  --g-accent-text: #0B0C0E;
+}
+[data-accent="amber"] {
+  --g-accent: #F0A93B;
+  --g-accent-hover: #FFBC5C;
+  --g-accent-pressed: #D18F26;
+  --g-accent-subtle: rgba(240, 169, 59, 0.12);
+  --g-focus-ring: #FFBC5C;
+  --g-accent-text: #0B0C0E;
+}
+[data-accent="cyan"] {
+  --g-accent: #38BDF8;
+  --g-accent-hover: #5CCBFB;
+  --g-accent-pressed: #1EA7E0;
+  --g-accent-subtle: rgba(56, 189, 248, 0.12);
+  --g-focus-ring: #5CCBFB;
+  --g-accent-text: #0B0C0E;
+}
+[data-accent="rose"] {
+  --g-accent: #F06292;
+  --g-accent-hover: #FF7EA8;
+  --g-accent-pressed: #D94C7C;
+  --g-accent-subtle: rgba(240, 98, 146, 0.12);
+  --g-focus-ring: #FF7EA8;
+  --g-accent-text: #0B0C0E;
+}
+
+/* ── Accent presets — light (WCAG AA text on accent, focus ring on white) ── */
+[data-theme="light"][data-accent="indigo"] {
+  --g-accent: #4F5BD5;
+  --g-accent-hover: #4650C4;
+  --g-accent-pressed: #3A44B0;
+  --g-accent-subtle: rgba(79, 91, 213, 0.10);
+  --g-focus-ring: #4F5BD5;
+  --g-accent-text: #FFFFFF;
+}
+[data-theme="light"][data-accent="emerald"] {
+  --g-accent: #0B7A45;
+  --g-accent-hover: #096B3C;
+  --g-accent-pressed: #085C34;
+  --g-accent-subtle: rgba(11, 122, 69, 0.10);
+  --g-focus-ring: #0B7A45;
+  --g-accent-text: #FFFFFF;
+}
+[data-theme="light"][data-accent="amber"] {
+  --g-accent: #A15C00;
+  --g-accent-hover: #8C5000;
+  --g-accent-pressed: #784400;
+  --g-accent-subtle: rgba(161, 92, 0, 0.10);
+  --g-focus-ring: #A15C00;
+  --g-accent-text: #FFFFFF;
+}
+[data-theme="light"][data-accent="cyan"] {
+  --g-accent: #0E7490;
+  --g-accent-hover: #0C6480;
+  --g-accent-pressed: #0A566F;
+  --g-accent-subtle: rgba(14, 116, 144, 0.10);
+  --g-focus-ring: #0E7490;
+  --g-accent-text: #FFFFFF;
+}
+[data-theme="light"][data-accent="rose"] {
+  --g-accent: #C2335F;
+  --g-accent-hover: #AB2B54;
+  --g-accent-pressed: #94244A;
+  --g-accent-subtle: rgba(194, 51, 95, 0.10);
+  --g-focus-ring: #C2335F;
+  --g-accent-text: #FFFFFF;
+}
+
+/* ── Motion preferences ────────────────────────────────────────────────────── */
+[data-motion="expressive"] {
+  --g-dur-fast: 130ms;
+  --g-dur-base: 200ms;
+  --g-dur-slow: 320ms;
+  --g-dur-celebrate: 500ms;
+  --g-dur-tween: 320ms;
+}
+
+[data-motion="reduced"] {
+  --g-dur-instant: 0ms;
+  --g-dur-fast: 1ms;
+  --g-dur-base: 1ms;
+  --g-dur-slow: 1ms;
+  --g-dur-celebrate: 1ms;
+  --g-dur-tween: 1ms;
+  --g-dur-pulse: 1ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root,
+  :host {
+    --g-dur-instant: 0ms;
+    --g-dur-fast: 1ms;
+    --g-dur-base: 1ms;
+    --g-dur-slow: 1ms;
+    --g-dur-celebrate: 1ms;
+    --g-dur-tween: 1ms;
+    --g-dur-pulse: 1ms;
+  }
+}

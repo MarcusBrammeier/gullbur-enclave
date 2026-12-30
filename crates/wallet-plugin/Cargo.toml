@@ -1,0 +1,20 @@
+[package]
+name = "wallet-plugin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "FPI wallet-plugin trait, capability model and shared data types for chain plugins"
+
+[dependencies]
+async-trait = ">=0.1,<1"
+crypto-core = { version = "1.0.0-beta.6", path = "../crypto-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+proptest = "1"
+
+[lints]
+workspace = true

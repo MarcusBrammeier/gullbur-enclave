@@ -1,0 +1,10 @@
+export { default as AppShell } from './AppShell.svelte';
+export { layoutModeForWidth } from './layout';
+export type { LayoutMode } from './layout';
+export { defaultTrustSnapshot } from './snapshot';
+export type { TrustSnapshotItem } from './snapshot';
+export { default as CommandPalette } from './CommandPalette.svelte';
+export { fuzzyScore, filterPaletteItems } from './commandPalette';
+export type { PaletteEntry } from './commandPalette';
+export { palette, openPalette, closePalette, togglePalette, resetPalette } from './palette.svelte';
+export { lockVault } from './session';

@@ -1,0 +1,13 @@
+{
+  "identifier": "default",
+  "description": "Default capabilities for Gullbúr Enclave",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "biometric:default",
+    "biometric:allow-authenticate",
+    "notification:allow-is-permission-granted",
+    "notification:allow-request-permission",
+    "notification:allow-notify"
+  ]
+}
