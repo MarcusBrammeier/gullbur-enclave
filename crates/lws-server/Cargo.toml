@@ -1,0 +1,33 @@
+[package]
+name = "lws-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Gullbúr Enclave — self-hosted Monero light-wallet-server (LWS) backend"
+
+[[bin]]
+name = "gullbur-lws"
+path = "src/main.rs"
+
+[lib]
+name = "lws_server"
+path = "src/lib.rs"
+
+[dependencies]
+axum = "0.8"
+curve25519-dalek = { workspace = true }
+hex = { workspace = true }
+plugin-xmr = { version = "1.0.0-beta.3", path = "../plugins/xmr" }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+sha3 = { workspace = true }
+tokio = { workspace = true }
+
+[lints]
+workspace = true

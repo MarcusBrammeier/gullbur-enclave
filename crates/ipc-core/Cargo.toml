@@ -1,0 +1,23 @@
+[package]
+name = "ipc-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "JSON-RPC 2.0 IPC server (WebSocket/unix socket, token auth, session encryption) and handler registry"
+
+[dependencies]
+crypto-core = { version = "1.0.0-beta.3", path = "../crypto-core" }
+gullbur-homedir = { version = "1.0.0-beta.3", path = "../homedir" }
+futures-util = ">=0.3,<1"
+ipc-protocol = { version = "1.0.0-beta.3", path = "../ipc-protocol" }
+rand = { workspace = true }
+serde_json = { workspace = true }
+subtle = "2"
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tokio-tungstenite = { workspace = true }
+tracing = { workspace = true }
+
+[lints]
+workspace = true

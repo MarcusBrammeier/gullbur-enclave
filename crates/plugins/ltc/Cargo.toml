@@ -1,0 +1,24 @@
+[package]
+name = "plugin-ltc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Litecoin plugin — FPI reference implementation (Scrypt-based, LTC)"
+
+[dependencies]
+async-trait = { workspace = true }
+gullbur-bitcoin = { version = "1.0.0-beta.3", path = "../../bitcoin" }
+crypto-core = { version = "1.0.0-beta.3", path = "../../crypto-core" }
+hex = { workspace = true }
+reqwest = { workspace = true }
+serde_json = { workspace = true }
+wallet-plugin = { version = "1.0.0-beta.3", path = "../../wallet-plugin" }
+
+[dev-dependencies]
+k256 = { workspace = true }
+tokio = { workspace = true }
+futures = "0.3"
+
+[lints]
+workspace = true
