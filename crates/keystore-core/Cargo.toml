@@ -1,0 +1,23 @@
+[package]
+name = "keystore-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Keystore envelopes — Argon2id disk encryption and device-key provider for vault secrets"
+
+[dependencies]
+aes-gcm = { workspace = true }
+argon2 = { workspace = true }
+sha2 = { workspace = true }
+hkdf = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+zeroize = { workspace = true }
+thiserror = { workspace = true }
+keyring = { workspace = true }
+rand = { workspace = true }
+gullbur-homedir = { version = "1.0.0-beta.8", path = "../homedir" }
+
+[lints]
+workspace = true

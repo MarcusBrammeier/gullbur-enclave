@@ -1,0 +1,26 @@
+[package]
+name = "gullbur-x402"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "x402 HTTP 402 payments — in-house implementation (v2 + v1 reader)"
+
+[lib]
+name = "x402"
+
+[dependencies]
+async-trait = { workspace = true }
+axum = "0.8"
+crypto-core = { version = "1.0.0-beta.8", path = "../crypto-core" }
+hex = { workspace = true }
+k256 = { workspace = true }
+rand = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,23 @@
+[package]
+name = "auth-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Authentication state machine — unlock levels, auth status, session and auto-lock policy for the vault"
+
+[dependencies]
+async-trait = ">=0.1,<1"
+crypto-core = { version = "1.0.0-beta.8", path = "../crypto-core" }
+ed25519-dalek = { workspace = true }
+hex = ">=0.4,<1"
+serde = { workspace = true }
+rand = { workspace = true }
+thiserror = { workspace = true }
+zeroize = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }
+
+[lints]
+workspace = true

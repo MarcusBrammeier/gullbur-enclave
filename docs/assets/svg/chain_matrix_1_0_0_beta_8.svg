@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1040" viewBox="0 0 1920 1040" role="img" aria-label="Gullbúr Enclave chain matrix — v1.0.0-beta.8">
+<title>Gullbúr Enclave chain matrix — v1.0.0-beta.8</title>
+<defs><defs><radialGradient id="bgGlowA" cx="88%" cy="-6%" r="80%"><stop offset="0%" stop-color="#5C67DB" stop-opacity="0.22"/><stop offset="55%" stop-color="#5C67DB" stop-opacity="0.05"/><stop offset="100%" stop-color="#0B0C0E" stop-opacity="0"/></radialGradient><radialGradient id="bgGlowB" cx="6%" cy="108%" r="70%"><stop offset="0%" stop-color="#D98A1F" stop-opacity="0.15"/><stop offset="60%" stop-color="#D98A1F" stop-opacity="0.035"/><stop offset="100%" stop-color="#0B0C0E" stop-opacity="0"/></radialGradient><pattern id="bgGrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1D1E23" stroke-width="1" opacity="0.55"/></pattern></defs><linearGradient id="goldText" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0%" stop-color="#FCE3A1"/><stop offset="50%" stop-color="#F7C96B"/><stop offset="100%" stop-color="#D98A1F"/></linearGradient><linearGradient id="goldTextHi" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0%" stop-color="#FCE3A1"/><stop offset="60%" stop-color="#F7C96B"/><stop offset="100%" stop-color="#E7B55B"/></linearGradient><linearGradient id="indigoText" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A5AEFF"/><stop offset="100%" stop-color="#828FFF"/></linearGradient></defs>
+<rect x="0.00" y="0.00" width="1920.00" height="1040.00" rx="0" fill="#0B0C0E"/>
+<rect x="0.00" y="0.00" width="1920.00" height="1040.00" rx="0" fill="url(#bgGrid)" opacity="0.55"/>
+<rect x="0.00" y="0.00" width="1920.00" height="1040.00" rx="0" fill="url(#bgGlowA)"/>
+<rect x="0.00" y="0.00" width="1920.00" height="1040.00" rx="0" fill="url(#bgGlowB)"/>
+<rect x="16.00" y="16.00" width="1888.00" height="1008.00" rx="18" fill="none" stroke="#262832" stroke-width="1.2"/>
+<text x="40.00" y="72.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="url(#goldTextHi)">Chain capability matrix</text>
+<text x="40.00" y="110.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#94A3B8">What works today per chain — no aspirational checkmarks. Mainnet is beta-gated on every row.</text>
+<rect x="1734.61" y="36.00" width="145.39" height="34.00" rx="17.0" fill="#16181F" stroke="#D98A1F" stroke-width="1.2"/>
+<text x="1748.61" y="58.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="600" fill="#FCE3A1">v1.0.0-beta.8</text>
+<text x="40.00" y="150.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">✓ supported    ◐ partial    ✗ not supported    — n/a</text>
+<text x="1880.00" y="150.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="end">4 chains · 20 networks · 43-method AUTH_TABLE</text>
+<clipPath id="tableClip"><rect x="32" y="176" width="1856" height="732" rx="14"/></clipPath>
+<g clip-path="url(#tableClip)">
+<rect x="32.00" y="176.00" width="1856.00" height="732.00" rx="0" fill="#111216"/>
+<rect x="32.00" y="176.00" width="1856.00" height="76.00" rx="0" fill="#16181F"/>
+<line x1="148.00" y1="176.00" x2="148.00" y2="908.00" stroke="#262832" stroke-width="1.0" opacity="0.7"/>
+<line x1="332.00" y1="176.00" x2="332.00" y2="908.00" stroke="#262832" stroke-width="1.0" opacity="0.7"/>
+<line x1="516.00" y1="176.00" x2="516.00" y2="908.00" stroke="#262832" stroke-width="1.0" opacity="0.7"/>
+<line x1="692.00" y1="176.00" x2="692.00" y2="908.00" stroke="#262832" stroke-width="1.0" opacity="0.7"/>
+<line x1="864.00" y1="176.00" x2="864.00" y2="908.00" stroke="#262832" stroke-width="1.0" opacity="0.7"/>
+<line x1="1052.00" y1="176.00" x2="1052.00" y2="908.00" stroke="#262832" stroke-width="1.0" opacity="0.7"/>
+<line x1="1268.00" y1="176.00" x2="1268.00" y2="908.00" stroke="#262832" stroke-width="1.0" opacity="0.7"/>
+<line x1="1418.00" y1="176.00" x2="1418.00" y2="908.00" stroke="#262832" stroke-width="1.0" opacity="0.7"/>
+<line x1="1624.00" y1="176.00" x2="1624.00" y2="908.00" stroke="#262832" stroke-width="1.0" opacity="0.7"/>
+<text x="56.00" y="221.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">CHAIN</text>
+<text x="172.00" y="210.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">SEND /</text>
+<text x="172.00" y="229.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">RECEIVE</text>
+<text x="356.00" y="210.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">PSBT /</text>
+<text x="356.00" y="229.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">TYPE-2 TX</text>
+<text x="540.00" y="210.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">RBF /</text>
+<text x="540.00" y="229.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">SPEEDUP</text>
+<text x="716.00" y="221.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">MULTISIG</text>
+<text x="888.00" y="210.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">TOKENS /</text>
+<text x="888.00" y="229.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">ERC-20</text>
+<text x="1076.00" y="210.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">DECOYS /</text>
+<text x="1076.00" y="229.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">BP+ / CLSAG</text>
+<text x="1292.00" y="210.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">TOR</text>
+<text x="1292.00" y="229.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">SOCKS5H</text>
+<text x="1442.00" y="210.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">LEDGER</text>
+<text x="1442.00" y="229.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">(L2 ONLY)</text>
+<text x="1648.00" y="210.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">BETA</text>
+<text x="1648.00" y="229.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">STATUS</text>
+<rect x="32.00" y="252.00" width="4.00" height="164.00" rx="0" fill="#F7931A"/>
+<text x="56.00" y="328.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#F7931A">BTC</text>
+<text x="56.00" y="354.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Bitcoin</text>
+<text x="172.00" y="316.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="195.86" y="316.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="172.00" y="342.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Native SegWit</text>
+<text x="172.00" y="362.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">PSBT-ready</text>
+<text x="356.00" y="316.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="379.86" y="316.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="356.00" y="342.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">PSBT v0</text>
+<text x="356.00" y="362.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">unsigned export</text>
+<text x="540.00" y="316.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="563.86" y="316.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="540.00" y="342.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Full RBF</text>
+<text x="540.00" y="362.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">fee bump</text>
+<text x="716.00" y="316.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="739.86" y="316.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="716.00" y="342.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">P2WSH</text>
+<text x="716.00" y="362.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">2-of-3</text>
+<text x="888.00" y="316.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#94A3B8">—</text>
+<text x="911.86" y="316.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">n/a</text>
+<text x="888.00" y="342.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">UTXO only</text>
+<text x="1076.00" y="316.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#94A3B8">—</text>
+<text x="1099.86" y="316.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">n/a</text>
+<text x="1076.00" y="342.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">UTXO only</text>
+<text x="1292.00" y="316.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="1315.86" y="316.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="1292.00" y="342.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">socks5h</text>
+<text x="1292.00" y="362.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">opt-in</text>
+<text x="1442.00" y="316.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#94A3B8">—</text>
+<text x="1465.86" y="316.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">n/a</text>
+<text x="1442.00" y="342.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">APDU layer only</text>
+<text x="1648.00" y="316.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#FBC25A">◐</text>
+<text x="1671.86" y="316.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FBC25A">Beta-gated</text>
+<text x="1648.00" y="342.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">mainnet locked</text>
+<text x="1648.00" y="362.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">beta gate -32001</text>
+<rect x="32.00" y="416.00" width="1856.00" height="164.00" rx="0" fill="#0F1115"/>
+<line x1="32.00" y1="416.00" x2="1888.00" y2="416.00" stroke="#262832" stroke-width="1.0" opacity="0.9"/>
+<rect x="32.00" y="416.00" width="4.00" height="164.00" rx="0" fill="#60A5FA"/>
+<text x="56.00" y="492.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#60A5FA">LTC</text>
+<text x="56.00" y="518.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Litecoin</text>
+<text x="172.00" y="480.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="195.86" y="480.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="172.00" y="506.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Native SegWit</text>
+<text x="172.00" y="526.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">PSBT-ready</text>
+<text x="356.00" y="480.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="379.86" y="480.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="356.00" y="506.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">PSBT v0</text>
+<text x="356.00" y="526.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">unsigned export</text>
+<text x="540.00" y="480.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="563.86" y="480.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="540.00" y="506.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Opt-in RBF</text>
+<text x="540.00" y="526.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">fee bump</text>
+<text x="716.00" y="480.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#94A3B8">—</text>
+<text x="739.86" y="480.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">n/a</text>
+<text x="716.00" y="506.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">BTC only</text>
+<text x="888.00" y="480.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#94A3B8">—</text>
+<text x="911.86" y="480.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">n/a</text>
+<text x="888.00" y="506.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">UTXO only</text>
+<text x="1076.00" y="480.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#94A3B8">—</text>
+<text x="1099.86" y="480.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">n/a</text>
+<text x="1076.00" y="506.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">UTXO only</text>
+<text x="1292.00" y="480.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="1315.86" y="480.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="1292.00" y="506.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">socks5h</text>
+<text x="1292.00" y="526.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">opt-in</text>
+<text x="1442.00" y="480.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#94A3B8">—</text>
+<text x="1465.86" y="480.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">n/a</text>
+<text x="1442.00" y="506.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">not supported</text>
+<text x="1648.00" y="480.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#FBC25A">◐</text>
+<text x="1671.86" y="480.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FBC25A">Beta-gated</text>
+<text x="1648.00" y="506.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">mainnet locked</text>
+<text x="1648.00" y="526.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">beta gate -32001</text>
+<line x1="32.00" y1="580.00" x2="1888.00" y2="580.00" stroke="#262832" stroke-width="1.0" opacity="0.9"/>
+<rect x="32.00" y="580.00" width="4.00" height="164.00" rx="0" fill="#818CF8"/>
+<text x="56.00" y="656.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#818CF8">EVM</text>
+<text x="56.00" y="682.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">EVM</text>
+<text x="172.00" y="644.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="195.86" y="644.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="172.00" y="670.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Native + ERC-20</text>
+<text x="172.00" y="690.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">EIP-1559</text>
+<text x="356.00" y="644.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="379.86" y="644.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="356.00" y="670.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">EIP-1559 Type-2</text>
+<text x="356.00" y="690.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">nonce-managed</text>
+<text x="540.00" y="644.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#F87171">✗</text>
+<text x="563.86" y="644.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#F87171">No</text>
+<text x="540.00" y="670.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">No RBF</text>
+<text x="540.00" y="690.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">not exposed</text>
+<text x="716.00" y="644.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#F87171">✗</text>
+<text x="739.86" y="644.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#F87171">No</text>
+<text x="716.00" y="670.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Not supported</text>
+<text x="888.00" y="644.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="911.86" y="644.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="888.00" y="670.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">ERC-20</text>
+<text x="888.00" y="690.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">send &amp; receive</text>
+<text x="1076.00" y="644.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#94A3B8">—</text>
+<text x="1099.86" y="644.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">n/a</text>
+<text x="1076.00" y="670.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">not applicable</text>
+<text x="1292.00" y="644.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="1315.86" y="644.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="1292.00" y="670.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">socks5h</text>
+<text x="1292.00" y="690.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">opt-in</text>
+<text x="1442.00" y="644.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#FBC25A">◐</text>
+<text x="1465.86" y="644.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FBC25A">Partial</text>
+<text x="1442.00" y="670.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">L2 address import</text>
+<text x="1442.00" y="690.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">no device signing</text>
+<text x="1648.00" y="644.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#FBC25A">◐</text>
+<text x="1671.86" y="644.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FBC25A">Beta-gated</text>
+<text x="1648.00" y="670.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">mainnet locked</text>
+<text x="1648.00" y="690.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">beta gate -32001</text>
+<rect x="32.00" y="744.00" width="1856.00" height="164.00" rx="0" fill="#0F1115"/>
+<line x1="32.00" y1="744.00" x2="1888.00" y2="744.00" stroke="#262832" stroke-width="1.0" opacity="0.9"/>
+<rect x="32.00" y="744.00" width="4.00" height="164.00" rx="0" fill="#FF6600"/>
+<text x="56.00" y="820.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#FF6600">XMR</text>
+<text x="56.00" y="846.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Monero</text>
+<text x="172.00" y="808.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="195.86" y="808.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="172.00" y="834.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Native XMR</text>
+<text x="172.00" y="854.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">subaddresses</text>
+<text x="356.00" y="808.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#FBC25A">◐</text>
+<text x="379.86" y="808.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FBC25A">Partial</text>
+<text x="356.00" y="834.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">tx set export</text>
+<text x="356.00" y="854.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">no PSBT format</text>
+<text x="540.00" y="808.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#F87171">✗</text>
+<text x="563.86" y="808.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#F87171">No</text>
+<text x="540.00" y="834.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">No RBF</text>
+<text x="540.00" y="854.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">not supported</text>
+<text x="716.00" y="808.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#F87171">✗</text>
+<text x="739.86" y="808.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#F87171">No</text>
+<text x="716.00" y="834.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">Not supported</text>
+<text x="888.00" y="808.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#F87171">✗</text>
+<text x="911.86" y="808.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#F87171">No</text>
+<text x="888.00" y="834.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">XMR native only</text>
+<text x="888.00" y="854.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">no ERC-20</text>
+<text x="1076.00" y="808.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="1099.86" y="808.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="1076.00" y="834.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">RingCT · BP+</text>
+<text x="1076.00" y="854.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">CLSAG ring signatures</text>
+<text x="1292.00" y="808.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#4ADE80">✓</text>
+<text x="1315.86" y="808.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#4ADE80">Yes</text>
+<text x="1292.00" y="834.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">socks5h</text>
+<text x="1292.00" y="854.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">opt-in</text>
+<text x="1442.00" y="808.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#94A3B8">—</text>
+<text x="1465.86" y="808.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#94A3B8">n/a</text>
+<text x="1442.00" y="834.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">not supported</text>
+<text x="1648.00" y="808.00" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="19" font-weight="700" fill="#FBC25A">◐</text>
+<text x="1671.86" y="808.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#FBC25A">Beta-gated</text>
+<text x="1648.00" y="834.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">mainnet locked</text>
+<text x="1648.00" y="854.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8">beta gate -32001</text>
+</g>
+<rect x="32.00" y="176.00" width="1856.00" height="732.00" rx="14" fill="none" stroke="#343746" stroke-width="1.4"/>
+<text x="40.00" y="950.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="600" fill="#FBC25A">All four chains are beta-gated on mainnet · testnet/regtest only until the gate lifts</text>
+<text x="40.00" y="1004.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#94A3B8">github.com/MarcusBrammeier/gullbur-enclave</text>
+<text x="1880.00" y="1004.00" font-family="Liberation Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="end">Apache-2.0 OR GPL-3.0-or-later</text>
+<text x="960.00" y="1004.00" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="400" fill="#64748B" text-anchor="middle">v1.0.0-beta.8</text>
+</svg>

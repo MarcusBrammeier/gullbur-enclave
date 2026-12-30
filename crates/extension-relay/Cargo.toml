@@ -1,0 +1,33 @@
+[package]
+name = "extension-relay"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "EIP-6963 browser extension relay — native messaging host, method router, permission manager"
+
+[[bin]]
+name = "gullbur-relay"
+path = "src/main.rs"
+
+[dependencies]
+crypto-core = { version = "1.0.0-beta.8", path = "../crypto-core" }
+hex = { workspace = true }
+ipc-protocol = { version = "1.0.0-beta.8", path = "../ipc-protocol" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = ">=0.3,<1"
+tokio-tungstenite = { workspace = true }
+futures-util = ">=0.3,<1"
+clap = { version = ">=4,<5", features = ["derive"] }
+
+[dev-dependencies]
+auth-core = { version = "1.0.0-beta.8", path = "../auth-core" }
+tokio = { workspace = true }
+vault-core = { version = "1.0.0-beta.8", path = "../vault-core" }
+ipc-core = { version = "1.0.0-beta.8", path = "../ipc-core" }
+zeroize = { workspace = true }
+
+[lints]
+workspace = true
